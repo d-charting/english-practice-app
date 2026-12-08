@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "a1-greetings",
+      "level": "A1",
+      "title": "Meeting new people",
+      "titleVi": "Gặp gỡ người mới",
+      "topic": "Daily life",
+      "sentences": [
+        {
+          "id": "a1-greetings-1",
+          "text": "Hello, my name is Anna.",
+          "vi": "Xin chào, tên tôi là Anna."
+        },
+        {
+          "id": "a1-greetings-2",
+          "text": "Nice to meet you.",
+          "vi": "Rất vui được gặp bạn."
+        },
+        {
+          "id": "a1-greetings-3",
+          "text": "Where are you from?",
+          "vi": "Bạn đến từ đâu?"
+        },
+        {
+          "id": "a1-greetings-4",
+          "text": "I am from Vietnam.",
+          "vi": "Tôi đến từ Việt Nam."
+        },
+        {
+          "id": "a1-greetings-5",
+          "text": "This is my friend Tom.",
+          "vi": "Đây là bạn tôi, Tom."
+        }
+      ]
+    },
+    {
+      "id": "a1-routine",
+      "level": "A1",
+      "title": "My day",
+      "titleVi": "Một ngày của tôi",
+      "topic": "Daily life",
+      "sentences": [
+        {
+          "id": "a1-routine-1",
+          "text": "I get up at seven.",
+          "vi": "Tôi thức dậy lúc bảy giờ."
+        },
+        {
+          "id": "a1-routine-2",
+          "text": "I eat breakfast with my family.",
+          "vi": "Tôi ăn sáng cùng gia đình."
+        },
+        {
+          "id": "a1-routine-3",
+          "text": "I go to work by bus.",
+          "vi": "Tôi đi làm bằng xe buýt."
+        },
+        {
+          "id": "a1-routine-4",
+          "text": "I come home at six.",
+          "vi": "Tôi về nhà lúc sáu giờ."
+        },
+        {
+          "id": "a1-routine-5",
+          "text": "I read a book before bed.",
+          "vi": "Tôi đọc sách trước khi ngủ."
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping",
+      "level": "A2",
+      "title": "At the market",
+      "titleVi": "Ở chợ",
+      "topic": "Shopping",
+      "sentences": [
+        {
+          "id": "a2-shopping-1",
+          "text": "How much are these apples?",
+          "vi": "Những quả táo này giá bao nhiêu?"
+        },
+        {
+          "id": "a2-shopping-2",
+          "text": "They are two dollars a kilo.",
+          "vi": "Chúng giá hai đô la một ký."
+        },
+        {
+          "id": "a2-shopping-3",
+          "text": "Can I pay by card?",
+          "vi": "Tôi có thể trả bằng thẻ không?"
+        },
+        {
+          "id": "a2-shopping-4",
+          "text": "I need a bag for the vegetables.",
+          "vi": "Tôi cần một cái túi để đựng rau."
+        },
+        {
+          "id": "a2-shopping-5",
+          "text": "Thank you, have a nice day.",
+          "vi": "Cảm ơn, chúc một ngày tốt lành."
+        }
+      ]
+    },
+    {
+      "id": "a2-weekend",
+      "level": "A2",
+      "title": "Last weekend",
+      "titleVi": "Cuối tuần trước",
+      "topic": "Free time",
+      "sentences": [
+        {
+          "id": "a2-weekend-1",
+          "text": "Last Saturday I visited my grandparents.",
+          "vi": "Thứ Bảy tuần trước tôi đã thăm ông bà."
+        },
+        {
+          "id": "a2-weekend-2",
+          "text": "We cooked a big lunch together.",
+          "vi": "Chúng tôi đã cùng nhau nấu một bữa trưa lớn."
+        },
+        {
+          "id": "a2-weekend-3",
+          "text": "In the afternoon it started to rain.",
+          "vi": "Buổi chiều trời bắt đầu mưa."
+        },
+        {
+          "id": "a2-weekend-4",
+          "text": "So we stayed inside and watched a film.",
+          "vi": "Vì vậy chúng tôi ở trong nhà và xem phim."
+        },
+        {
+          "id": "a2-weekend-5",
+          "text": "It was a quiet but happy weekend.",
+          "vi": "Đó là một cuối tuần yên tĩnh nhưng vui vẻ."
+        }
+      ]
+    },
+    {
+      "id": "b1-job",
+      "level": "B1",
+      "title": "Starting a new job",
+      "titleVi": "Bắt đầu công việc mới",
+      "topic": "Work",
+      "sentences": [
+        {
+          "id": "b1-job-1",
+          "text": "I started a new job at a design company last month."
+        },
+        {
+          "id": "b1-job-2",
+          "text": "My colleagues have been really helpful so far."
+        },
+        {
+          "id": "b1-job-3",
+          "text": "The hardest part is remembering everyone's names."
+        },
+        {
+          "id": "b1-job-4",
+          "text": "We usually have a short meeting every Monday morning."
+        },
+        {
+          "id": "b1-job-5",
+          "text": "I think I'm going to enjoy working there."
+        }
+      ]
+    },
+    {
+      "id": "b1-travel",
+      "level": "B1",
+      "title": "A trip that went wrong",
+      "titleVi": "Chuyến đi không suôn sẻ",
+      "topic": "Travel",
+      "sentences": [
+        {
+          "id": "b1-travel-1",
+          "text": "Our flight was delayed for almost four hours."
+        },
+        {
+          "id": "b1-travel-2",
+          "text": "By the time we arrived, the hotel had given our room away."
+        },
+        {
+          "id": "b1-travel-3",
+          "text": "The receptionist apologised and found us another place nearby."
+        },
+        {
+          "id": "b1-travel-4",
+          "text": "It turned out to be even nicer than the first one."
+        },
+        {
+          "id": "b1-travel-5",
+          "text": "Sometimes things go wrong for a good reason."
+        }
+      ]
+    },
+    {
+      "id": "b2-cities",
+      "level": "B2",
+      "title": "Living in big cities",
+      "titleVi": "Sống ở thành phố lớn",
+      "topic": "Society",
+      "sentences": [
+        {
+          "id": "b2-cities-1",
+          "text": "More and more young people are moving to big cities in search of work."
+        },
+        {
+          "id": "b2-cities-2",
+          "text": "Although salaries are higher, the cost of living can be overwhelming."
+        },
+        {
+          "id": "b2-cities-3",
+          "text": "Many people end up sharing small flats with strangers."
+        },
+        {
+          "id": "b2-cities-4",
+          "text": "On the other hand, cities offer opportunities that villages simply can't."
+        },
+        {
+          "id": "b2-cities-5",
+          "text": "Finding the right balance is a challenge for an entire generation."
+        }
+      ]
+    },
+    {
+      "id": "b2-sleep",
+      "level": "B2",
+      "title": "Why sleep matters",
+      "titleVi": "Vì sao giấc ngủ quan trọng",
+      "topic": "Health",
+      "sentences": [
+        {
+          "id": "b2-sleep-1",
+          "text": "Scientists agree that most adults need between seven and nine hours of sleep."
+        },
+        {
+          "id": "b2-sleep-2",
+          "text": "Without enough rest, our ability to concentrate drops noticeably."
+        },
+        {
+          "id": "b2-sleep-3",
+          "text": "Looking at bright screens late at night makes it harder to fall asleep."
+        },
+        {
+          "id": "b2-sleep-4",
+          "text": "Keeping a regular bedtime, even at weekends, can make a real difference."
+        },
+        {
+          "id": "b2-sleep-5",
+          "text": "It's one of the simplest ways to improve your overall health."
+        }
+      ]
+    },
+    {
+      "id": "c1-remote",
+      "level": "C1",
+      "title": "The future of remote work",
+      "titleVi": "Tương lai của làm việc từ xa",
+      "topic": "Work",
+      "sentences": [
+        {
+          "id": "c1-remote-1",
+          "text": "The shift to remote work has forced companies to rethink what an office is actually for."
+        },
+        {
+          "id": "c1-remote-2",
+          "text": "Some managers worry that creativity suffers when teams rarely meet in person."
+        },
+        {
+          "id": "c1-remote-3",
+          "text": "Others argue that flexibility has made their staff noticeably more productive."
+        },
+        {
+          "id": "c1-remote-4",
+          "text": "What seems likely is that a hybrid model will become the norm rather than the exception."
+        },
+        {
+          "id": "c1-remote-5",
+          "text": "Whichever way it goes, the nine-to-five routine is unlikely to return in its old form."
+        }
+      ]
+    },
+    {
+      "id": "c1-language",
+      "level": "C1",
+      "title": "How children learn language",
+      "titleVi": "Trẻ em học ngôn ngữ thế nào",
+      "topic": "Science",
+      "sentences": [
+        {
+          "id": "c1-language-1",
+          "text": "Children pick up their first language without ever being formally taught grammar."
+        },
+        {
+          "id": "c1-language-2",
+          "text": "By the age of four, most of them can produce remarkably complex sentences."
+        },
+        {
+          "id": "c1-language-3",
+          "text": "Researchers still debate how much of this ability is innate and how much is learned."
+        },
+        {
+          "id": "c1-language-4",
+          "text": "What's clear is that constant exposure to conversation plays a crucial role."
+        },
+        {
+          "id": "c1-language-5",
+          "text": "Adults, by contrast, tend to rely far more on conscious study and memorisation."
+        }
+      ]
+    },
+    {
+      "id": "c2-attention",
+      "level": "C2",
+      "title": "The attention economy",
+      "titleVi": "Nền kinh tế của sự chú ý",
+      "topic": "Technology",
+      "sentences": [
+        {
+          "id": "c2-attention-1",
+          "text": "In an economy built on attention, every notification is, in effect, a small bid for your time."
+        },
+        {
+          "id": "c2-attention-2",
+          "text": "Designers have become extraordinarily skilled at exploiting our appetite for novelty."
+        },
+        {
+          "id": "c2-attention-3",
+          "text": "The upshot is that sustained concentration has quietly become something of a luxury."
+        },
+        {
+          "id": "c2-attention-4",
+          "text": "Critics contend that the onus shouldn't fall solely on individuals to resist these pressures."
+        },
+        {
+          "id": "c2-attention-5",
+          "text": "Whether regulation can keep pace with the technology remains very much an open question."
+        }
+      ]
+    },
+    {
+      "id": "c2-humour",
+      "level": "C2",
+      "title": "Humour across cultures",
+      "titleVi": "Sự hài hước giữa các nền văn hóa",
+      "topic": "Culture",
+      "sentences": [
+        {
+          "id": "c2-humour-1",
+          "text": "Few things are as notoriously difficult to translate as a joke."
+        },
+        {
+          "id": "c2-humour-2",
+          "text": "British humour, with its fondness for understatement, often baffles newcomers."
+        },
+        {
+          "id": "c2-humour-3",
+          "text": "Irony, in particular, relies on a shared understanding that outsiders may simply lack."
+        },
+        {
+          "id": "c2-humour-4",
+          "text": "Getting a joke in a second language is arguably a better test of fluency than any exam."
+        },
+        {
+          "id": "c2-humour-5",
+          "text": "It shows you've grasped not just the words, but the assumptions lying beneath them."
+        }
+      ]
+    }
+  ]
+}
