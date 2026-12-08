@@ -33,7 +33,7 @@ void main() {
         contentRepositoryProvider.overrideWithValue(testContent()),
         speechPlayerProvider.overrideWithValue(tts),
       ],
-      child: const EnglishPracticeApp(),
+      child: const EchoWriteApp(),
     ));
     await tester.pumpAndSettle();
 
@@ -66,7 +66,7 @@ void main() {
         contentRepositoryProvider.overrideWithValue(testContent()),
         speechPlayerProvider.overrideWithValue(FakeSpeechPlayer()),
       ],
-      child: const EnglishPracticeApp(),
+      child: const EchoWriteApp(),
     ));
     await tester.pumpAndSettle();
     expect(find.text('Gặp gỡ người mới'), findsOneWidget);

@@ -18,7 +18,7 @@ class S {
 
   static const _strings = <String, Map<String, String>>{
     'en': {
-      'appTitle': 'English Practice',
+      'appTitle': 'EchoWrite',
       'library': 'Lessons',
       'progress': 'Progress',
       'settings': 'Settings',
@@ -69,7 +69,7 @@ class S {
       'scoring': 'Pronunciation scoring',
       'scoringAzure': 'Azure pronunciation assessment (detailed)',
       'scoringDevice': 'On-device word check (basic). Add an Azure key for detailed scores.',
-      'welcome': 'Welcome! Pick your level',
+      'welcome': 'Welcome to EchoWrite! Pick your level',
       'welcomeDesc': 'You can change it any time in Settings.',
       'start': 'Start',
       'micDenied': 'Microphone permission is needed to practise speaking.',
@@ -79,7 +79,7 @@ class S {
       'b2': 'Upper intermediate', 'c1': 'Advanced', 'c2': 'Proficient',
     },
     'vi': {
-      'appTitle': 'Luyện tiếng Anh',
+      'appTitle': 'EchoWrite',
       'library': 'Bài học',
       'progress': 'Tiến độ',
       'settings': 'Cài đặt',
@@ -130,7 +130,7 @@ class S {
       'scoring': 'Chấm điểm phát âm',
       'scoringAzure': 'Chấm điểm phát âm Azure (chi tiết)',
       'scoringDevice': 'Kiểm tra từ trên máy (cơ bản). Thêm khóa Azure để chấm chi tiết.',
-      'welcome': 'Chào mừng! Hãy chọn trình độ của bạn',
+      'welcome': 'Chào mừng đến EchoWrite! Hãy chọn trình độ của bạn',
       'welcomeDesc': 'Bạn có thể đổi bất cứ lúc nào trong Cài đặt.',
       'start': 'Bắt đầu',
       'micDenied': 'Cần quyền micro để luyện nói.',
