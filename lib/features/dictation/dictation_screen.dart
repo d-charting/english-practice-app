@@ -34,7 +34,7 @@ class _DictationScreenState extends ConsumerState<DictationScreen> {
     super.initState();
     _showHint = widget.lesson.level.usesGapFill;
     _player; // resolve while mounted
-    WidgetsBinding.instance.addPostFrameCallback((_) => _play());
+    WidgetsBinding.instance.addPostFrameCallback((_) => _play(auto: true));
   }
 
   @override
@@ -44,9 +44,10 @@ class _DictationScreenState extends ConsumerState<DictationScreen> {
     super.dispose();
   }
 
-  Future<void> _play({bool slow = false}) async {
+  Future<void> _play({bool slow = false, bool auto = false}) async {
     final settings = ref.read(settingsProvider);
-    setState(() => _replays++);
+    // The automatic first play is not a replay.
+    if (!auto) setState(() => _replays++);
     await _player.speak(
           _sentence.text,
           accent: settings.accentFor(_index),
@@ -79,7 +80,7 @@ class _DictationScreenState extends ConsumerState<DictationScreen> {
       _result = null;
       _controller.clear();
     });
-    _play();
+    _play(auto: true);
   }
 
   void _retry() {
