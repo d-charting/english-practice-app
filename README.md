@@ -1,4 +1,4 @@
-# English Practice
+# EchoWrite
 
 A Flutter mobile app (Android and iOS) for practising English with **shadowing** and **dictation**, for learners from CEFR **A1 to C2**. The interface is in English and Vietnamese.
 

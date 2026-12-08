@@ -8,14 +8,14 @@ import '../features/onboarding/onboarding_screen.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/settings/settings_screen.dart';
 
-class EnglishPracticeApp extends ConsumerWidget {
-  const EnglishPracticeApp({super.key});
+class EchoWriteApp extends ConsumerWidget {
+  const EchoWriteApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final settings = ref.watch(settingsProvider);
     return MaterialApp(
-      title: 'English Practice',
+      title: 'EchoWrite',
       debugShowCheckedModeBanner: false,
       locale: Locale(settings.uiLanguage),
       supportedLocales: S.supported.map(Locale.new).toList(),
